@@ -38,7 +38,9 @@
 引用本稿時可附冊次、欄號與整理日期，並引原書書誌。原件的利用依[京都大學標示](https://rmda.kulib.kyoto-u.ac.jp/license_icon/free-license)。
 ## 資料引用
 
-Chu, Chen-Yu (2026). *《補正醫案類語》全五冊十二卷（1846，京都大學附屬圖書館富士川文庫 イ/368，RB00000833） / Ian ruigo (1846): Medical case terminology in Edo Japan, a transcription with Japanese glosses*. Version 0.2.0. GitHub. [poplolioi11/kyoto-rb00000833-ian-ruigo-1846](https://github.com/poplolioi11/kyoto-rb00000833-ian-ruigo-1846)
+Chu, Chen-Yu (2026). *《補正醫案類語》全五冊十二卷（1846，京都大學附屬圖書館富士川文庫 イ/368，RB00000833） / Ian ruigo (1846): Medical case terminology in Edo Japan, a transcription with Japanese glosses*. Version 0.2.0. Zenodo. [https://doi.org/10.5281/zenodo.25230881](https://doi.org/10.5281/zenodo.25230881)
+
+[系列 DOI](https://doi.org/10.5281/zenodo.25230880) · [固定版本 ZIP](https://github.com/poplolioi11/kyoto-rb00000833-ian-ruigo-1846/releases/download/v0.2.0/kyoto-rb00000833-ian-ruigo-1846-v0.2.0.zip)
 
 [ORCID](https://orcid.org/0009-0003-9738-6914) · [下載全本](https://github.com/poplolioi11/kyoto-rb00000833-ian-ruigo-1846/archive/refs/heads/main.zip) · [方法](METHODS.md) · [授權](LICENSE.md)
 
