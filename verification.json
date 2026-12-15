@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-15",
+  "scope": "京都大学附属図書館所蔵・富士川文庫 イ/368，全五冊。",
+  "aggregate": {
+    "frames": 199,
+    "columns_reading": 3089,
+    "main_and_inline_codepoints": 54605,
+    "open_glyph_slots": 11,
+    "opening_circles": 4220,
+    "rubrics": 525,
+    "compared_frames": 81
+  },
+  "volumes": [
+    {
+      "volume": 1,
+      "han_characters": 6364,
+      "frames": 35,
+      "columns_reading": 433,
+      "main_and_inline_codepoints": 7068,
+      "open_glyph_slots": 4,
+      "opening_circles": 530,
+      "rubrics": 46,
+      "compared_frames": 26
+    },
+    {
+      "volume": 2,
+      "han_characters": 8821,
+      "frames": 34,
+      "columns_reading": 560,
+      "main_and_inline_codepoints": 9730,
+      "open_glyph_slots": 4,
+      "opening_circles": 905,
+      "rubrics": 145,
+      "compared_frames": 16
+    },
+    {
+      "volume": 3,
+      "han_characters": 8244,
+      "frames": 31,
+      "columns_reading": 487,
+      "main_and_inline_codepoints": 8899,
+      "open_glyph_slots": 0,
+      "opening_circles": 655,
+      "rubrics": 77,
+      "compared_frames": 12
+    },
+    {
+      "volume": 4,
+      "han_characters": 13488,
+      "frames": 49,
+      "columns_reading": 798,
+      "main_and_inline_codepoints": 14424,
+      "open_glyph_slots": 2,
+      "opening_circles": 934,
+      "rubrics": 118,
+      "compared_frames": 15
+    },
+    {
+      "volume": 5,
+      "han_characters": 12963,
+      "frames": 50,
+      "columns_reading": 811,
+      "main_and_inline_codepoints": 14484,
+      "open_glyph_slots": 1,
+      "opening_circles": 1196,
+      "rubrics": 139,
+      "compared_frames": 12
+    }
+  ],
+  "han_characters": 49880,
+  "all_columns": 3099,
+  "tei_reconstructed_columns": 3099,
+  "separate_readings_checked": 398,
+  "ocr_files_checked": 199,
+  "ditto_expansions": 147,
+  "questions_grouped": 861,
+  "reading_segments": 866,
+  "linked_kana": 189,
+  "linked_kana_for_review": 78,
+  "supplement_loci": 19,
+  "region_pairs": 21,
+  "pdf": {
+    "pages": 109,
+    "destinations": [
+      2,
+      6,
+      10,
+      16,
+      26,
+      34,
+      35,
+      41,
+      51,
+      59,
+      63,
+      70,
+      76,
+      87,
+      97,
+      101,
+      102,
+      104
+    ],
+    "source_links": 954
+  },
+  "remarks": "字數為閱讀層漢字碼位，計內嵌小注、序目。排除題簽、重拍、標點、缺字符號、校記和旁訓。檔案間一致性無法量測識字正確率。",
+  "gloss_comparison_groups": {
+    "同詞異訓": 3,
+    "同訓異詞": 16
+  }
+}

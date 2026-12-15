@@ -1,0 +1,48 @@
+{
+  "cff-version": "1.2.0",
+  "type": "dataset",
+  "message": "Please cite this release and the original Kyoto University Library witness.",
+  "authors": [
+    {
+      "given-names": "Chen-Yu",
+      "family-names": "Chu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "title": "《補正醫案類語》全五冊十二卷（1846，京都大學附屬圖書館富士川文庫 イ/368，RB00000833） / Ian ruigo (1846): Medical case terminology in Edo Japan, a transcription with Japanese glosses",
+  "version": "0.2.0",
+  "date-released": "2026-12-15",
+  "url": "https://github.com/poplolioi11/kyoto-rb00000833-ian-ruigo-1846",
+  "repository-code": "https://github.com/poplolioi11/kyoto-rb00000833-ian-ruigo-1846",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "History of medicine",
+    "醫學史",
+    "History of medicine in Japan",
+    "日本醫學史",
+    "Medical terminology",
+    "醫學術語",
+    "Medical case histories",
+    "醫案",
+    "Symptoms and signs",
+    "症狀與體徵",
+    "Medical lexicography",
+    "醫學辭書",
+    "Classical Chinese",
+    "漢文",
+    "Kanbun kundoku",
+    "漢文訓讀",
+    "Japanese glosses",
+    "日語旁訓",
+    "Katakana",
+    "片假名",
+    "Edo period",
+    "江戶時代",
+    "Textual criticism",
+    "版本校勘",
+    "Digital humanities",
+    "數位人文",
+    "醫案類語",
+    "Ian ruigo"
+  ]
+}

@@ -1,0 +1,618 @@
+{
+  "scope": "僅據兩組同幅實圖 51–54 覆看，於 0833 單本初錄封存後另作。欄號 R 為右面、L 為左面，兩面皆自右向左起算。座標 [左,上,右,下] 為各原圖像素，左上為原點，標示檢視區域。",
+  "summary": [
+    "兩組在第 51 至 54 幅均從卷三舌部末轉齒部、面部，至卷三末及卷四肢體類目次。所比大字行界、黑地白文題、目次細項位置相合，未見整條文字增刪。",
+    "0832 第 54 幅目次有朱筆數字及欄外朱書殘跡，0833 同處未見。其他差異包括表面斑塊、旁訓筆畫清晰度及分隔圈缺口。"
+  ],
+  "limits": [
+    "僅描述圖像可見情況。文字差異無法單獨證明同版、翻刻、修版或刷次。",
+    "紙張、攝影、解析度、墨色與透背均可能改變筆畫可見度。小訓不清、疑字及缺筆不作有意改字或刪補的證據。未作全書或逐點逐字校勘。",
+    "圖像定位按所列尺寸，未必適用原寸影像。"
+  ],
+  "findings": [
+    {
+      "frame": 51,
+      "field": "R1–R9",
+      "type": "分部與行款",
+      "0832": {
+        "box": [
+          970,
+          284,
+          1611,
+          1178
+        ],
+        "evidence": "R2 雜載，R5 行首小注正宗，R6 齒牙齦齶低起另列，R7 齒色，R8 行首落及外臺，R9 齒動。",
+        "image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000832%2F02%2FRB00000832_00051_0.ptif/full/2000,/0/default.jpg"
+      },
+      "0833": {
+        "box": [
+          1209,
+          296,
+          2011,
+          1407
+        ],
+        "evidence": "黑地題與小注均在所列位置，R6 同低起，下留長空，R8 同止於外臺。",
+        "image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000833%2F02%2FRB00000833_00051_0.ptif/full/2400,/0/default.jpg"
+      },
+      "assessment": "轉部位置一致，未見增列標目或整欄移行。"
+    },
+    {
+      "frame": 51,
+      "field": "R5–R7 中下",
+      "type": "紙面與透背",
+      "0832": {
+        "box": [
+          1100,
+          504,
+          1322,
+          1030
+        ],
+        "evidence": "R5–R6 間有一束黃褐斜長痕，往左下延至 R6 空白處。R6 下方透背淡字。",
+        "image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000832%2F02%2FRB00000832_00051_0.ptif/full/2000,/0/default.jpg"
+      },
+      "0833": {
+        "box": [
+          1399,
+          613,
+          1664,
+          1245
+        ],
+        "evidence": "同處未見等長斜痕，R7 第一圈左方另見短黃褐線，R6 下亦見透背。",
+        "image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000833%2F02%2FRB00000833_00051_0.ptif/full/2400,/0/default.jpg"
+      },
+      "assessment": "僅記紙面差異，未將淡印列入正文。"
+    },
+    {
+      "frame": 51,
+      "field": "R7 傷寒後圈",
+      "type": "圈線",
+      "0832": {
+        "box": [
+          1096,
+          851,
+          1189,
+          1068
+        ],
+        "evidence": "前板齒燥下小注傷寒，其後的○下方兩筆分離。",
+        "image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000832%2F02%2FRB00000832_00051_0.ptif/full/2000,/0/default.jpg"
+      },
+      "0833": {
+        "box": [
+          1405,
+          993,
+          1498,
+          1272
+        ],
+        "evidence": "同注後的○下部輪廓與下字接近相連。",
+        "image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000833%2F02%2FRB00000833_00051_0.ptif/full/2400,/0/default.jpg"
+      },
+      "assessment": "兩本皆有分隔圈，下部著墨不同。"
+    },
+    {
+      "frame": 51,
+      "field": "L3、L5、L7",
+      "type": "黑地題與墨色",
+      "0832": {
+        "box": [
+          432,
+          275,
+          824,
+          483
+        ],
+        "evidence": "齒擊、齒閉、齒痛相間列於欄首，下均有○。齒閉黑底較深。",
+        "image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000832%2F02%2FRB00000832_00051_0.ptif/full/2000,/0/default.jpg"
+      },
+      "0833": {
+        "box": [
+          537,
+          302,
+          1002,
+          532
+        ],
+        "evidence": "各題與圈均在同一欄首，齒閉左側黑底較淡，門框仍可辨。",
+        "image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000833%2F02%2FRB00000833_00051_0.ptif/full/2400,/0/default.jpg"
+      },
+      "assessment": "題序相同。"
+    },
+    {
+      "frame": 51,
+      "field": "L9 行首",
+      "type": "字旁墨痕",
+      "0832": {
+        "box": [
+          303,
+          289,
+          393,
+          394
+        ],
+        "evidence": "牙上方一字左旁及ムシバ小訓可見，左旁頂畫稍淡。",
+        "image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000832%2F02%2FRB00000832_00051_0.ptif/full/2000,/0/default.jpg"
+      },
+      "0833": {
+        "box": [
+          373,
+          297,
+          484,
+          461
+        ],
+        "evidence": "同字左旁上端可見深黑小點，下方小訓及牙仍可辨。",
+        "image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000833%2F02%2FRB00000833_00051_0.ptif/full/2400,/0/default.jpg"
+      },
+      "assessment": "本處為字跡清晰度之別，不據此判定增字。"
+    },
+    {
+      "frame": 52,
+      "field": "R2、R7、L2–L4、L8",
+      "type": "分部與行款",
+      "0832": {
+        "box": [
+          306,
+          286,
+          1550,
+          580
+        ],
+        "evidence": "R2 齒齦、R7 齒雜載。L2 齒下小注同，L3 面部顔色低起，L4 面澤、L8 面白。",
+        "image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000832%2F02%2FRB00000832_00052_0.ptif/full/2000,/0/default.jpg"
+      },
+      "0833": {
+        "box": [
+          367,
+          297,
+          1975,
+          688
+        ],
+        "evidence": "兩面題次相同，L2 在行首小注後大段留白，L3 面部顔色亦低起。",
+        "image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000833%2F02%2FRB00000833_00052_0.ptif/full/2400,/0/default.jpg"
+      },
+      "assessment": "兩本齒部至面部交界與行款一致。"
+    },
+    {
+      "frame": 52,
+      "field": "L1 跌左旁訓",
+      "type": "旁訓清晰度",
+      "0832": {
+        "box": [
+          860,
+          873,
+          956,
+          1167
+        ],
+        "evidence": "一日跌傷其的跌左有上下兩字「コケ」，末字其下部也清。",
+        "image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000832%2F02%2FRB00000832_00052_0.ptif/full/2000,/0/default.jpg"
+      },
+      "0833": {
+        "box": [
+          1074,
+          1072,
+          1184,
+          1400
+        ],
+        "evidence": "跌左上字似封口黑框，下字僅見零碎淡點，末字其下半墨淡。",
+        "image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000833%2F02%2FRB00000833_00052_0.ptif/full/2400,/0/default.jpg"
+      },
+      "assessment": "0832 可供核訓。0833 的缺筆無從判定是版面或攝影所致。"
+    },
+    {
+      "frame": 52,
+      "field": "R7 口、內之間",
+      "type": "局部表面痕跡",
+      "0832": {
+        "box": [
+          1099,
+          428,
+          1198,
+          578
+        ],
+        "evidence": "齒雜載下○口内，兩字右側未見同形茶色小塊。",
+        "image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000832%2F02%2FRB00000832_00052_0.ptif/full/2000,/0/default.jpg"
+      },
+      "0833": {
+        "box": [
+          1428,
+          464,
+          1555,
+          699
+        ],
+        "evidence": "口的右下、内的右上可見斜向茶褐小塊。",
+        "image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000833%2F02%2FRB00000833_00052_0.ptif/full/2400,/0/default.jpg"
+      },
+      "assessment": "兩字仍可辨，未見新增詞。"
+    },
+    {
+      "frame": 53,
+      "field": "R2–R9、L1–L9",
+      "type": "題次與版面",
+      "0832": {
+        "box": [
+          303,
+          285,
+          1541,
+          1182
+        ],
+        "evidence": "R2 僅行首薛己。R3 面青、R6 面黄。L1、L3、L6、L8、L9 分別面紫、面黑、面赤、面平、面斑。",
+        "image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000832%2F02%2FRB00000832_00053_0.ptif/full/2000,/0/default.jpg"
+      },
+      "0833": {
+        "box": [
+          377,
+          300,
+          1970,
+          1410
+        ],
+        "evidence": "同列七個黑地題，R2 亦僅行首注。R9 以喻氏注收，L9 以類案注收。",
+        "image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000833%2F02%2FRB00000833_00053_0.ptif/full/2400,/0/default.jpg"
+      },
+      "assessment": "題與行末互相對應，未見標題或整案的增刪。"
+    },
+    {
+      "frame": 53,
+      "field": "L7–L9 上部",
+      "type": "黑地與旁訓",
+      "0832": {
+        "box": [
+          307,
+          292,
+          531,
+          555
+        ],
+        "evidence": "面平、面斑黑底有淡白斑駁，面平下的面顔左訓若干筆很淺。",
+        "image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000832%2F02%2FRB00000832_00053_0.ptif/full/2000,/0/default.jpg"
+      },
+      "0833": {
+        "box": [
+          373,
+          305,
+          649,
+          665
+        ],
+        "evidence": "兩題背景亦有斑點，但下方小訓「カホツキモ」較易見。",
+        "image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000833%2F02%2FRB00000833_00053_0.ptif/full/2400,/0/default.jpg"
+      },
+      "assessment": "兩本可互校淡刻筆畫。"
+    },
+    {
+      "frame": 53,
+      "field": "L6 痧脹注後",
+      "type": "疑字並存",
+      "0832": {
+        "box": [
+          506,
+          740,
+          620,
+          1014
+        ],
+        "evidence": "○面與赤之間共有兩字，首字右有頁，次字下見近罒、艮、寸的結構。",
+        "image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000832%2F02%2FRB00000832_00053_0.ptif/full/2000,/0/default.jpg"
+      },
+      "0833": {
+        "box": [
+          627,
+          954,
+          747,
+          1221
+        ],
+        "evidence": "字數與部件位置同，次字上方筆畫交疊，下部與赤字相接。",
+        "image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000833%2F02%2FRB00000833_00053_0.ptif/full/2400,/0/default.jpg"
+      },
+      "assessment": "次字疑「爵」，首字與次字讀法均待核，暫不作文字差異。"
+    },
+    {
+      "frame": 53,
+      "field": "R3–R5 欄外天頭",
+      "type": "欄外墨點",
+      "0832": {
+        "box": [
+          1216,
+          132,
+          1547,
+          289
+        ],
+        "evidence": "接近 R3 上方有一簇深色短痕，更右另見淡黑小痕。",
+        "image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000832%2F02%2FRB00000832_00053_0.ptif/full/2000,/0/default.jpg"
+      },
+      "0833": {
+        "box": [
+          1578,
+          142,
+          1965,
+          293
+        ],
+        "evidence": "R5 上方有一枚較深小點，R3 上方未見等形墨痕。",
+        "image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000833%2F02%2FRB00000833_00053_0.ptif/full/2400,/0/default.jpg"
+      },
+      "assessment": "未見可確讀的題記。"
+    },
+    {
+      "frame": 53,
+      "field": "R4 氣口脉下字",
+      "type": "疑似墨點",
+      "0832": {
+        "box": [
+          1317,
+          655,
+          1405,
+          943
+        ],
+        "evidence": "氣口脉下、無上為大，撇捺間留白。",
+        "image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000832%2F02%2FRB00000832_00053_0.ptif/full/2000,/0/default.jpg"
+      },
+      "0833": {
+        "box": [
+          1701,
+          806,
+          1788,
+          1163
+        ],
+        "evidence": "相應大字撇捺間有細碎淡點，字頂和橫右側也見淡雜點。",
+        "image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000833%2F02%2FRB00000833_00053_0.ptif/full/2400,/0/default.jpg"
+      },
+      "assessment": "0833 字形宜優先核「大」並保留「太」疑讀。僅憑幾處淡點不判定改刻。"
+    },
+    {
+      "frame": 54,
+      "field": "R2、R5、R9，L1–L2",
+      "type": "卷末與次卷起首",
+      "0832": {
+        "box": [
+          798,
+          283,
+          1540,
+          852
+        ],
+        "evidence": "R2 面腫，R5 面雜載，R9 終題見離部病候門第一終。L1 離部第二，L2 目次病候門第一肢體類。",
+        "image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000832%2F02%2FRB00000832_00054_0.ptif/full/2000,/0/default.jpg"
+      },
+      "0833": {
+        "box": [
+          979,
+          295,
+          1980,
+          1003
+        ],
+        "evidence": "兩處黑地題、終題及新目次位置相同，L2 較 L1 低一字。",
+        "image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000833%2F02%2FRB00000833_00054_0.ptif/full/2400,/0/default.jpg"
+      },
+      "assessment": "卷三至卷四在同幅轉換，沒有額外插入全欄。"
+    },
+    {
+      "frame": 54,
+      "field": "L3–L9",
+      "type": "目次大題與支序",
+      "0832": {
+        "box": [
+          316,
+          422,
+          824,
+          1174
+        ],
+        "evidence": "身體總稱、皮膚腠理、手膊臂肘、脚膝股髀、手脚俱稱、肩腋腰背、胸膈心脇，七列下接小目。",
+        "image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000832%2F02%2FRB00000832_00054_0.ptif/full/2000,/0/default.jpg"
+      },
+      "0833": {
+        "box": [
+          385,
+          490,
+          1006,
+          1407
+        ],
+        "evidence": "題次及下方小目相應。L3、L5、L6、L7 有雙支，L4、L8、L9 單支。",
+        "image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000833%2F02%2FRB00000833_00054_0.ptif/full/2400,/0/default.jpg"
+      },
+      "assessment": "未見整項大題或小目增刪，個別異體筆畫仍待核。"
+    },
+    {
+      "frame": 54,
+      "field": "L3、L5–L7 下支",
+      "type": "目次小目分支核對",
+      "0832": {
+        "box": [
+          449,
+          608,
+          813,
+          1168
+        ],
+        "evidence": "L3 右支肥字一目之下另有單字身，左支由冷起。L5 右支手冷熱居末，左支自手麻起，指甲下雜載。L6 右末脚冷熱、左末雜載。L7 動下列痛、腫等，左上僅雜載。",
+        "image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000832%2F02%2FRB00000832_00054_0.ptif/full/2000,/0/default.jpg"
+      },
+      "0833": {
+        "box": [
+          550,
+          708,
+          1001,
+          1399
+        ],
+        "evidence": "同位置可見 L3 單字身、L5 指及指甲、L6 左支較短，L7 左支僅雜載。",
+        "image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000833%2F02%2FRB00000833_00054_0.ptif/full/2400,/0/default.jpg"
+      },
+      "assessment": "分支與換支位置一致，單字身不可漏錄。"
+    },
+    {
+      "frame": 54,
+      "field": "L4–L9 大題末字右鄰",
+      "type": "朱筆數字",
+      "0832": {
+        "box": [
+          350,
+          546,
+          789,
+          630
+        ],
+        "evidence": "由右至左，理、肘、髀、稱、背、脇之右依序有朱筆三、三、四、六、七、八。「三」重出，未見「五」。",
+        "image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000832%2F02%2FRB00000832_00054_0.ptif/full/2000,/0/default.jpg"
+      },
+      "0833": {
+        "box": [
+          390,
+          620,
+          944,
+          744
+        ],
+        "evidence": "同六處僅有黑字及少量淡透背，未見朱筆數字。",
+        "image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000833%2F02%2FRB00000833_00054_0.ptif/full/2400,/0/default.jpg"
+      },
+      "assessment": "朱筆另記，不合入印本黑字目次。數字用途和書寫時間待考。"
+    },
+    {
+      "frame": 54,
+      "field": "左面上框外最左沿",
+      "type": "欄外朱書",
+      "0832": {
+        "box": [
+          270,
+          123,
+          333,
+          310
+        ],
+        "evidence": "三個上下排列的朱色殘字，上二字左側不全，下字可見門右旁形。",
+        "image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000832%2F02%2FRB00000832_00054_0.ptif/full/2000,/0/default.jpg"
+      },
+      "0833": {
+        "box": [
+          281,
+          126,
+          389,
+          340
+        ],
+        "evidence": "相應上方紙邊及疊頁外沿未見同樣紅字。",
+        "image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000833%2F02%2FRB00000833_00054_0.ptif/full/2400,/0/default.jpg"
+      },
+      "assessment": "不據殘筆補足全詞。"
+    },
+    {
+      "frame": 54,
+      "field": "右面上框外最右沿",
+      "type": "欄外朱痕",
+      "0832": {
+        "box": [
+          1580,
+          130,
+          1650,
+          287
+        ],
+        "evidence": "沿紙緣有數組極淡紅色短痕，與左上朱字高低大致相對。",
+        "image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000832%2F02%2FRB00000832_00054_0.ptif/full/2000,/0/default.jpg"
+      },
+      "0833": {
+        "box": [
+          2000,
+          127,
+          2110,
+          312
+        ],
+        "evidence": "未見對應紅色短痕。",
+        "image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000833%2F02%2FRB00000833_00054_0.ptif/full/2400,/0/default.jpg"
+      },
+      "assessment": "淡痕不單列成詞，無法判斷是否沾印。"
+    },
+    {
+      "frame": 54,
+      "field": "R4 覆甌左訓下端及 R5 額右旁",
+      "type": "訓旁遮蔽",
+      "0832": {
+        "box": [
+          1283,
+          295,
+          1419,
+          655
+        ],
+        "evidence": "在本事注左下、額右旁見旁訓末「ヤウナ」，ウ與ナ之間筆畫相接。",
+        "image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000832%2F02%2FRB00000832_00054_0.ptif/full/2000,/0/default.jpg"
+      },
+      "0833": {
+        "box": [
+          1618,
+          309,
+          1795,
+          744
+        ],
+        "evidence": "同處「ヤ」以下可見近長菱形黑斑，末字受遮。",
+        "image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000833%2F02%2FRB00000833_00054_0.ptif/full/2400,/0/default.jpg"
+      },
+      "assessment": "0832 可供核訓。兩本腫如覆甌及本事小注均在，無從將黑斑判為有意塗除。"
+    },
+    {
+      "frame": 54,
+      "field": "R3 有字之下",
+      "type": "共見字形覆核",
+      "0832": {
+        "box": [
+          1375,
+          721,
+          1466,
+          843
+        ],
+        "evidence": "有字左下レ旁，下一字頂點、橫、左長撇及左兩點構成疒，內為昜。",
+        "image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000832%2F02%2FRB00000832_00054_0.ptif/full/2000,/0/default.jpg"
+      },
+      "0833": {
+        "box": [
+          1774,
+          877,
+          1879,
+          1016
+        ],
+        "evidence": "同字疒頂點貼近有下，左撇兩點可辨，右下昜形同。",
+        "image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00000833%2F02%2FRB00000833_00054_0.ptif/full/2400,/0/default.jpg"
+      },
+      "assessment": "放大後兩本均宜讀為瘍。此處係供覆核的讀法"
+    }
+  ],
+  "sources": {
+    "0832-51.jpg": {
+      "sha256": "6d122f9f92ed66438d4e0a0b2cbac2ebf2c877323523154830a8ef4585b2f20e",
+      "dimensions": [
+        2000,
+        1333
+      ]
+    },
+    "0833-51.jpg": {
+      "sha256": "e2ccde6e8af2b3bfb57fcb50c2b76d1d2044af3cd5a1c22c107d80f32599679d",
+      "dimensions": [
+        2400,
+        1600
+      ]
+    },
+    "0832-52.jpg": {
+      "sha256": "5d8bd60096423b4db7c0dcb59aef6fe87d3f97a4f3ffb3f733a42c7c9b93f7a9",
+      "dimensions": [
+        2000,
+        1333
+      ]
+    },
+    "0833-52.jpg": {
+      "sha256": "b5dfb33d29785ad90e69a7454a277888540126e35c370ad5bf322e15b8e8e460",
+      "dimensions": [
+        2400,
+        1600
+      ]
+    },
+    "0832-53.jpg": {
+      "sha256": "f1ee3afeaf5480c71a712730203c8c7c76865ed7c79d7cb4d80e286225292d67",
+      "dimensions": [
+        2000,
+        1333
+      ]
+    },
+    "0833-53.jpg": {
+      "sha256": "b5a607c116176ce1c58bbe4b79c1d47df0a1078cb2162102aa651fdee7f98f6d",
+      "dimensions": [
+        2400,
+        1600
+      ]
+    },
+    "0832-54.jpg": {
+      "sha256": "89453b88e59b60f208e61522c86c877bf250123c2236c2515bcd13332e372246",
+      "dimensions": [
+        2000,
+        1333
+      ]
+    },
+    "0833-54.jpg": {
+      "sha256": "f85cdf949c26a7724a3b97bb4e85c62c6eb70931211f964807d06b145fcc33d9",
+      "dimensions": [
+        2400,
+        1600
+      ]
+    }
+  }
+}
